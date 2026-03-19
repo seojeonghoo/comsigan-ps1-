@@ -13,7 +13,7 @@
 그래서 가장 짧게 쓸 수 있는 명령은 아래와 같습니다.
 
 ```powershell
-.\comtime.ps1 timetable -Grade 1 -Class 1
+.\comtime.ps1 timetable -Grade 1 -Class 3
 ```
 
 ## 사용법
